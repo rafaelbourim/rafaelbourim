@@ -1,10 +1,10 @@
 # Rafael Bourim
 
-**Independent web developer · Brazil · Remote**
+**Independent full-stack developer · Brazil · Remote**
 
-I build websites, interactive catalogs, and custom web tools for businesses. I also work with design teams and agencies that need a front-end partner to turn a brief or an existing design into a working site.
+I build websites, interactive catalogs, and web applications for businesses, and work with design teams when they need a development partner. I work across the interface, API, and database, including authentication, data modeling, and deployment.
 
-I tend to focus on the parts that are hard to judge in a mockup: how a layout adapts to a phone, how a product is revealed as you scroll, and how an interface responds when you actually use it.
+One example is [Exacta](https://exacta.app.br), a study platform I develop. Its question bank keeps earlier attempts tied to the version of the question the student answered, so later editorial changes don't rewrite past results. I work with **TypeScript, React, and Next.js** on the web, **Python and FastAPI** for the API, and **PostgreSQL, SQLAlchemy, and Alembic** for data and migrations. I use **Docker** for deployment.
 
 [Em português](#em-português)
 
@@ -35,9 +35,9 @@ Put a sphere or a slab in front of a grid. Change the particle spread, refractio
 
 ## Em português
 
-Sou desenvolvedor web independente, no Brasil, e trabalho remotamente. Faço sites, catálogos interativos e ferramentas web sob medida para empresas. Também colaboro com equipes de design e agências na implementação, a partir de um briefing ou de um layout já definido.
+Sou desenvolvedor full-stack independente, no Brasil, e trabalho remotamente. Faço sites, catálogos interativos e aplicações web para empresas. Também trabalho com equipes de design que precisam de um parceiro técnico para implementar um projeto, da interface à API e ao banco de dados.
 
-Meu foco é o front-end: como a página se adapta ao celular, como o movimento ajuda a apresentar um produto e como a interface responde no uso real.
+Um exemplo é o [Exacta](https://exacta.app.br), plataforma de estudos que desenvolvo. O banco de questões mantém cada tentativa ligada à versão que o aluno respondeu, então uma revisão de conteúdo não reescreve o resultado anterior. Trabalho com **TypeScript, React e Next.js** na interface, **Python e FastAPI** na API, **PostgreSQL, SQLAlchemy e Alembic** para dados e migrações, e **Docker** na implantação.
 
 [Ver a rolagem (MP4)](media/portfolio-scroll.mp4)
 
