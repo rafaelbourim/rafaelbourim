@@ -1,26 +1,36 @@
 # Rafael Bourim
 
-I build interactive web interfaces and teach mathematics and physics. These projects start with things I want to make visible: how light bends through glass, how a product comes apart, and how a field of particles takes shape.
+**Web development · Interactive interfaces · Creative coding**
 
-[Português](#em-português)
+I build for the web and teach mathematics and physics. I use code to show things a still image can't: how a product comes apart, where glass bends light, and how a cloud of particles takes shape.
 
-## Selected work
+[Português](#em-português) · [Selected projects](#selected-projects)
 
-[![RB Core: a compact PC opens to reveal its cooling assembly](https://raw.githubusercontent.com/rafaelbourim/rb-motion-web/main/docs/media/rb-core.webp)](https://github.com/rafaelbourim/rb-motion-web#readme)
+## Portfolio preview
 
-**[RB Motion](https://github.com/rafaelbourim/rb-motion-web#readme)** · [Run RB Core](https://github.com/rafaelbourim/rb-motion-web#run-locally)  
-A scroll-driven scene engine. In RB Core, scroll down to take a mini PC apart and back up to put it together again.
+[![Rafael Bourim's web portfolio: a gold particle sphere beside the heading “Websites and digital systems”](media/portfolio-cover.webp)](media/portfolio-cover.webp)
 
-**[RB Liquid Glass](https://github.com/rafaelbourim/rb-liquid-glass-web#readme)** · [Run the glass demo](https://github.com/rafaelbourim/rb-liquid-glass-web#run-the-demo)  
-An optical study for the web. Follow the fine lines behind the panel as they bend along its edge while the center stays clear.
+A preview of my portfolio site, with selected work and a look at how I build it.
 
-**[RB Particle Engine](https://github.com/rafaelbourim/rb-particle-engine#readme)** · [Download the offline HTML](https://raw.githubusercontent.com/rafaelbourim/rb-particle-engine/main/dist/RB-Particle-Engine.html)  
-A WebGL workbench for particles and solid glass. Change the shape, tune refraction and absorption, then save your settings as a preset.
+## Selected projects
+
+### RB Motion
+A scroll-driven scene engine. Scroll through RB Core to open a mini PC and reveal its cooling assembly; scroll back up to put it together.
+
+[Source & documentation](https://github.com/rafaelbourim/rb-motion-web#readme) · [Run RB Core](https://github.com/rafaelbourim/rb-motion-web#run-locally)
+
+### RB Liquid Glass
+An optical study for the web. Follow the lines behind a panel as they bend around the rim while the center stays clear.
+
+[Source & documentation](https://github.com/rafaelbourim/rb-liquid-glass-web#readme) · [Run the glass demo](https://github.com/rafaelbourim/rb-liquid-glass-web#run-the-demo)
+
+### RB Particle Engine
+A WebGL workbench for particles and solid glass. Change the shape, tune refraction and absorption, and export the result as a preset.
+
+[Source & documentation](https://github.com/rafaelbourim/rb-particle-engine#readme) · [Get the offline HTML](https://github.com/rafaelbourim/rb-particle-engine/blob/main/dist/RB-Particle-Engine.html)
 
 ## Em português
 
-Desenvolvo interfaces interativas para a web e ensino matemática e física. Nestes projetos, uso o navegador para mostrar como a luz se desvia no vidro, como um produto é montado e como partículas formam um volume.
+Desenvolvo interfaces interativas para a web e ensino matemática e física. Estes projetos exploram três coisas que uma imagem parada não mostra bem: a montagem de um produto, o desvio da luz no vidro e o movimento de um campo de partículas.
 
-- **[RB Motion](https://github.com/rafaelbourim/rb-motion-web/blob/main/README.pt-BR.md):** motor de cenas por rolagem. No RB Core, a rolagem desmonta e remonta um mini PC.
-- **[RB Liquid Glass](https://github.com/rafaelbourim/rb-liquid-glass-web/blob/main/docs/pt-br.md):** estudo de refração nas bordas de um painel de vidro, sem deformar o texto.
-- **[RB Particle Engine](https://github.com/rafaelbourim/rb-particle-engine/blob/main/README.pt-BR.md):** bancada WebGL para explorar partículas, formas e vidro, com configurações exportáveis.
+[RB Motion](https://github.com/rafaelbourim/rb-motion-web/blob/main/README.pt-BR.md) · [RB Liquid Glass](https://github.com/rafaelbourim/rb-liquid-glass-web/blob/main/docs/pt-br.md) · [RB Particle Engine](https://github.com/rafaelbourim/rb-particle-engine/blob/main/README.pt-BR.md)
