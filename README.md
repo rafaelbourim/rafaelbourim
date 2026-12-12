@@ -31,11 +31,6 @@ Drag the refraction slider and follow a line through the edge of a glass panel. 
 
 [Source](https://github.com/rafaelbourim/rb-liquid-glass-web) · [Run the glass demo](https://github.com/rafaelbourim/rb-liquid-glass-web#run-the-demo)
 
-### RB Particle Engine
-Put a sphere or a slab in front of a grid. Change the particle spread, refraction and absorption, then save the combination as a preset.
-
-[Source](https://github.com/rafaelbourim/rb-particle-engine) · [Get the offline HTML](https://github.com/rafaelbourim/rb-particle-engine/blob/main/dist/RB-Particle-Engine.html)
-
 ## Em português
 
 Sou desenvolvedor full-stack independente, no Brasil, e trabalho remotamente. Desenvolvo sites, catálogos interativos e aplicações web para empresas, além de colaborar com equipes de design na implementação de projetos. Cuido da interface e da estrutura por trás dela, da autenticação e modelagem de dados à implantação.
@@ -49,4 +44,3 @@ Sou desenvolvedor full-stack independente, no Brasil, e trabalho remotamente. De
 
 - **[RB Motion](https://github.com/rafaelbourim/rb-motion-web/blob/main/README.pt-BR.md):** desmonte e remonte o mini PC com a rolagem.
 - **[RB Liquid Glass](https://github.com/rafaelbourim/rb-liquid-glass-web/blob/main/docs/pt-br.md):** ajuste a refração e compare a borda com o centro do painel.
-- **[RB Particle Engine](https://github.com/rafaelbourim/rb-particle-engine/blob/main/README.pt-BR.md):** troque a forma, distribua as partículas e combine vidro e fundo antes de exportar o preset.
