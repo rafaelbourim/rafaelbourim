@@ -2,9 +2,9 @@
 
 **Independent full-stack developer · Brazil · Remote**
 
-I build websites, interactive catalogs, and web applications for businesses, and work with design teams when they need a development partner. I work across the interface, API, and database, including authentication, data modeling, and deployment.
+I build websites, interactive catalogs, and web applications for businesses, and collaborate with design teams on implementation. My work covers the interface and the systems behind it, from authentication and data modeling to deployment.
 
-I work with **TypeScript, React, and Next.js** on the web, **Python and FastAPI** for the API, and **PostgreSQL, SQLAlchemy, and Alembic** for data and migrations. I use **Docker** for deployment.
+My main stack pairs **TypeScript, React, and Next.js** with **Python and FastAPI**. I use **PostgreSQL** for storage, **SQLAlchemy and Alembic** for data access and migrations, and **Docker** for deployment.
 
 [Em português](#em-português)
 
@@ -35,9 +35,9 @@ Put a sphere or a slab in front of a grid. Change the particle spread, refractio
 
 ## Em português
 
-Sou desenvolvedor full-stack independente, no Brasil, e trabalho remotamente. Faço sites, catálogos interativos e aplicações web para empresas. Também trabalho com equipes de design que precisam de um parceiro técnico para implementar um projeto, da interface à API e ao banco de dados.
+Sou desenvolvedor full-stack independente, no Brasil, e trabalho remotamente. Desenvolvo sites, catálogos interativos e aplicações web para empresas, além de colaborar com equipes de design na implementação de projetos. Cuido da interface e da estrutura por trás dela, da autenticação e modelagem de dados à implantação.
 
-Trabalho com **TypeScript, React e Next.js** na interface, **Python e FastAPI** na API, **PostgreSQL, SQLAlchemy e Alembic** para dados e migrações, e **Docker** na implantação.
+Na interface, uso **TypeScript, React e Next.js**; no back-end, **Python e FastAPI**. Trabalho com **PostgreSQL** para armazenamento, **SQLAlchemy e Alembic** para acesso a dados e migrações, e **Docker** para implantação.
 
 [Ver a rolagem (MP4)](media/portfolio-scroll.mp4)
 
