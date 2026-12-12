@@ -1,12 +1,16 @@
 # Rafael Bourim
 
-**Interactive web development**
+**Independent web developer · Brazil · Remote**
 
-My portfolio uses a single particle scene across the page. As you scroll, the scene changes scale and moves behind the glass panels instead of cutting to a new background. The three repositories below explore the same problems separately: how to tie a scene to scroll, how to render refraction, and how to give those effects controls another developer can reuse.
+I build websites, interactive catalogs, and custom web tools for businesses. I also work with design teams and agencies that need a front-end partner to turn a brief or an existing design into a working site.
 
-[Projetos em português](#em-português)
+I tend to focus on the parts that are hard to judge in a mockup: how a layout adapts to a phone, how a product is revealed as you scroll, and how an interface responds when you actually use it.
+
+[Em português](#em-português)
 
 ## Portfolio in motion
+
+The same particle scene runs through the page. Scroll to see it change scale and pass behind the glass panels.
 
 [![The portfolio scrolling through the particle sphere, glass panels, services and process](media/portfolio-scroll.webp)](media/portfolio-scroll.mp4)
 
@@ -31,7 +35,9 @@ Put a sphere or a slab in front of a grid. Change the particle spread, refractio
 
 ## Em português
 
-No portfólio, a mesma cena de partículas acompanha a página. Conforme a rolagem avança, a esfera muda de escala e passa por trás dos painéis de vidro, sem cortar para outro fundo. Nos repositórios abaixo, dá pra experimentar cada técnica separadamente, do controle da cena pela rolagem aos ajustes de refração e partículas.
+Sou desenvolvedor web independente, no Brasil, e trabalho remotamente. Faço sites, catálogos interativos e ferramentas web sob medida para empresas. Também colaboro com equipes de design e agências na implementação, a partir de um briefing ou de um layout já definido.
+
+Meu foco é o front-end: como a página se adapta ao celular, como o movimento ajuda a apresentar um produto e como a interface responde no uso real.
 
 [Ver a rolagem (MP4)](media/portfolio-scroll.mp4)
 
