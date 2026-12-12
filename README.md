@@ -4,7 +4,10 @@
 
 I build websites, interactive catalogs, and web applications for businesses, and collaborate with design teams on implementation. My work covers the interface and the systems behind it, from authentication and data modeling to deployment.
 
-My main stack pairs **TypeScript, React, and Next.js** with **Python and FastAPI**. I use **PostgreSQL** for storage, **SQLAlchemy and Alembic** for data access and migrations, and **Docker** for deployment.
+**Web:** HTML, CSS, JavaScript, TypeScript, React, and Next.js.  
+**Graphics and motion:** SVG, Canvas 2D, WebGL, Three.js, and GSAP.  
+**APIs and data:** Python, FastAPI, PostgreSQL, SQLAlchemy, and Alembic.  
+**Build, testing, and deployment:** Node.js, Vitest, Playwright, and Docker.
 
 [Em português](#em-português)
 
@@ -37,7 +40,10 @@ Put a sphere or a slab in front of a grid. Change the particle spread, refractio
 
 Sou desenvolvedor full-stack independente, no Brasil, e trabalho remotamente. Desenvolvo sites, catálogos interativos e aplicações web para empresas, além de colaborar com equipes de design na implementação de projetos. Cuido da interface e da estrutura por trás dela, da autenticação e modelagem de dados à implantação.
 
-Na interface, uso **TypeScript, React e Next.js**; no back-end, **Python e FastAPI**. Trabalho com **PostgreSQL** para armazenamento, **SQLAlchemy e Alembic** para acesso a dados e migrações, e **Docker** para implantação.
+**Web:** HTML, CSS, JavaScript, TypeScript, React e Next.js.  
+**Gráficos e animação:** SVG, Canvas 2D, WebGL, Three.js e GSAP.  
+**APIs e dados:** Python, FastAPI, PostgreSQL, SQLAlchemy e Alembic.  
+**Build, testes e implantação:** Node.js, Vitest, Playwright e Docker.
 
 [Ver a rolagem (MP4)](media/portfolio-scroll.mp4)
 
